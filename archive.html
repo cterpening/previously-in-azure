@@ -6,6 +6,13 @@
 .details ul{margin-top:.5rem}.details li{margin-bottom:.4rem}.details h3{margin-bottom:.3rem}.details p{max-width:76ch}.skip{position:absolute;left:-1000px}.skip:focus{left:12px;top:12px;z-index:99;padding:8px;background:var(--bg)} .episode .note{margin-top:16px}.details a,.row a{color:var(--blue)} details{scroll-margin-top:1rem}.row[hidden]{display:none}audio{display:block;width:100%;max-width:34rem;margin:.8rem 0 1rem;color-scheme:light}.pilot-note{margin:12px 0 0;padding:.8rem 1rem;border:1px solid var(--border);border-radius:12px;background:var(--panel);color:var(--muted);line-height:1.5}.pilot-note strong,.pilot-days strong{color:var(--ink)}.pilot-days{list-style:none;padding:0;margin:0}.pilot-days li{display:grid;grid-template-columns:5rem 1fr;gap:.65rem;padding:.65rem 0;border-top:1px solid var(--border);line-height:1.45}.pilot-days a{color:var(--blue)}.pilot-days time{white-space:nowrap;font-family:var(--mono)}@media(max-width:420px){.pilot-days li{grid-template-columns:3.8rem 1fr;gap:.5rem}}#watch .filter{flex-wrap:wrap}#watch .filter[hidden],#watch [hidden]{display:none}#watch .status.soon{background:#4a4028;color:#ffe2a4}#watch .status.past{background:#303748;color:#e1e7f2}</style><style>:root{--series-accent:#8cceff;--series-bg:#0c1220;--series-panel:#111c30;--series-line:#293a57;--series-muted:#b8c6d9;--series-text:#f3f7ff}</style>
 <link rel="stylesheet" href="assets/series-layout-v1.css">
 <style id="series-archive-layout">
+.series-home #watch .series-watch-row{display:grid;grid-template-columns:8.5rem minmax(0,1fr) auto;gap:.25rem 1rem;align-items:start;padding:.7rem 0;border-bottom:1px solid var(--series-line,#304058)}
+.series-home #watch .series-watch-row[hidden]{display:none}
+.series-watch-date,.series-watch-row time{color:var(--series-muted,#adbcd4);font-size:.92rem;font-variant-numeric:tabular-nums}
+.series-watch-row small{display:block;margin-top:.2rem;color:var(--series-muted,#adbcd4);font-size:.94rem}
+.series-home #watch .series-watch-empty{margin:0;color:var(--series-muted,#adbcd4)}
+.series-home .skip:not(:focus){position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+@media(max-width:42rem){.series-home #watch .series-watch-row{grid-template-columns:minmax(0,1fr)}}
 .series-home .series-band{margin:1.35rem 0;padding:clamp(1rem,3vw,1.6rem);background:var(--series-panel,#142035);border:1px solid var(--series-line,#304058);border-radius:1rem}
 .series-home .series-band h2{margin:0 0 .3rem;font-size:clamp(1.2rem,3vw,1.6rem)}
 .series-band .series-muted{margin:.25rem 0 .85rem}
