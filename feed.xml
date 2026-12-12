@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Previously in Azure</title>
+    <link>https://cterpening.github.io/previously-in-azure/</link>
+    <atom:link href="https://cterpening.github.io/previously-in-azure/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>An independent, short briefing on what changed in Azure and U.S. Azure Government, who is affected, and what to check next. Narration is AI-generated. Not affiliated with Microsoft.</description>
+    <language>en-us</language>
+    <itunes:author>Previously in Azure</itunes:author>
+    <itunes:owner>
+      <itunes:name>Previously in Azure</itunes:name>
+      <itunes:email>PreviouslyInPodcasts@hotmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://cterpening.github.io/previously-in-azure/artwork/show-cover.jpg"/>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Taiwan North opens and Databricks adds controls for views</title>
+      <link>https://cterpening.github.io/previously-in-azure/episodes/2026-12-08/</link>
+      <description>December 8, 2026 coverage: Taiwan North opens, and Databricks adds governance controls for views and publishing metric views to Power BI. Narration is AI-generated. The episode page includes the transcript and original sources.</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-azure/episodes/2026-12-08/</guid>
+      <pubDate>Wed, 09 Dec 2026 08:05:26 GMT</pubDate>
+      <itunes:duration>00:01:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-azure/audio/Previously-in-Azure-2026-12-08.mp3" length="1413412" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
