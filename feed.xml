@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>Previously in Azure</title>
     <link>https://cterpening.github.io/previously-in-azure/</link>
-    <atom:link href="https://cterpening.github.io/previously-in-azure/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://cterpening.github.io/previously-in-azure/feed.xml" rel="self" type="application/rss+xml" />
     <description>An independent, short briefing on what changed in Azure and U.S. Azure Government, who is affected, and what to check next. Narration is AI-generated. Not affiliated with Microsoft.</description>
     <language>en-us</language>
     <itunes:author>Previously in Azure</itunes:author>
@@ -11,10 +11,30 @@
       <itunes:name>Previously in Azure</itunes:name>
       <itunes:email>PreviouslyInPodcasts@hotmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://cterpening.github.io/previously-in-azure/artwork/show-cover.jpg"/>
-    <itunes:category text="Technology"/>
+    <itunes:image href="https://cterpening.github.io/previously-in-azure/artwork/show-cover.jpg" />
+    <itunes:category text="Technology" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>AKS retires the OS Guard preview</title>
+      <link>https://cterpening.github.io/previously-in-azure/episodes/2026-12-10/</link>
+      <description>December 10, 2026 coverage: AKS retires the OS Guard preview. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-azure/episodes/2026-12-10/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-azure/episodes/2026-12-10/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:10:56 +0000</pubDate>
+      <itunes:duration>00:01:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-azure/audio/Previously-in-Azure-2026-12-10.mp3" length="1070596" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>PostgreSQL 19 AI extensions and new Databricks account URLs</title>
+      <link>https://cterpening.github.io/previously-in-azure/episodes/2026-12-09/</link>
+      <description>December 9, 2026 coverage: PostgreSQL 19 AI extensions and new Databricks account URLs. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-azure/episodes/2026-12-09/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-azure/episodes/2026-12-09/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:49:08 +0000</pubDate>
+      <itunes:duration>00:02:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-azure/audio/Previously-in-Azure-2026-12-09.mp3" length="1461879" type="audio/mpeg" />
+    </item>
     <item>
       <title>Taiwan North opens and Databricks adds controls for views</title>
       <link>https://cterpening.github.io/previously-in-azure/episodes/2026-12-08/</link>
@@ -23,7 +43,57 @@
       <pubDate>Wed, 09 Dec 2026 08:05:26 GMT</pubDate>
       <itunes:duration>00:01:58</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://cterpening.github.io/previously-in-azure/audio/Previously-in-Azure-2026-12-08.mp3" length="1413412" type="audio/mpeg"/>
+      <enclosure url="https://cterpening.github.io/previously-in-azure/audio/Previously-in-Azure-2026-12-08.mp3" length="1413412" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Hybrid TLS, HorizonDB Terraform, and Databricks updates</title>
+      <link>https://cterpening.github.io/previously-in-azure/episodes/2026-12-07/</link>
+      <description>December 7, 2026 coverage: Check which clients can negotiate hybrid TLS in public Azure. This edition also covers Terraform support for HorizonDB and nine Azure Databricks changes, with general availability and beta kept separate. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-azure/episodes/2026-12-07/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-azure/episodes/2026-12-07/</guid>
+      <pubDate>Tue, 08 Dec 2026 08:03:52 +0000</pubDate>
+      <itunes:duration>00:03:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-azure/audio/Previously-in-Azure-2026-12-07-v1.mp3" length="2823540" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Retirement Watch: Redis Enterprise</title>
+      <link>https://cterpening.github.io/previously-in-azure/episodes/2026-12-06/</link>
+      <description>December 6, 2026 coverage: Azure Cache for Redis Enterprise and Enterprise Flash retire March 31, 2027. Start by inventorying affected apps and testing the replacement in nonproduction. This is a planning reminder, not a new launch. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-azure/episodes/2026-12-06/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-azure/episodes/2026-12-06/</guid>
+      <pubDate>Mon, 07 Dec 2026 20:53:44 +0000</pubDate>
+      <itunes:duration>00:01:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-azure/audio/Previously-in-Azure-2026-12-06-Retirement-Watch.mp3" length="983777" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Application Gateway can hide its server identity</title>
+      <link>https://cterpening.github.io/previously-in-azure/episodes/2026-12-03/</link>
+      <description>December 3, 2026 coverage: A generally available Application Gateway setting trims identifying information from gateway-generated responses. Verify what the backend still sends separately. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-azure/episodes/2026-12-03/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-azure/episodes/2026-12-03/</guid>
+      <pubDate>Mon, 07 Dec 2026 20:53:44 +0000</pubDate>
+      <itunes:duration>00:01:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-azure/audio/Previously-in-Azure-2026-12-03.mp3" length="989076" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Azure Local 2611: check the upgrade path</title>
+      <link>https://cterpening.github.io/previously-in-azure/episodes/2026-12-02/</link>
+      <description>December 2, 2026 coverage: The December 2 Azure Local 2611 build fixes an installer issue that previously required a stop at version 2609. Check your supported update path before rollout. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-azure/episodes/2026-12-02/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-azure/episodes/2026-12-02/</guid>
+      <pubDate>Mon, 07 Dec 2026 20:53:44 +0000</pubDate>
+      <itunes:duration>00:01:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-azure/audio/Previously-in-Azure-2026-12-02.mp3" length="967754" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Managed certificates return to API Management</title>
+      <link>https://cterpening.github.io/previously-in-azure/episodes/2026-12-01/</link>
+      <description>December 1, 2026 coverage: Managed certificate creation resumes for eligible classic API Management gateways. MySQL Flexible Server reaches general availability in India South Central. Retirement Watch covers the end of Foundry’s declarative workflows preview. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-azure/episodes/2026-12-01/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-azure/episodes/2026-12-01/</guid>
+      <pubDate>Mon, 07 Dec 2026 20:53:44 +0000</pubDate>
+      <itunes:duration>00:02:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-azure/audio/Previously-in-Azure-2026-12-01-v4.mp3" length="1498903" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
