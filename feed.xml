@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>Azure DNS disruption: what West Europe operators should check</title>
+  <link>https://azure.previouslyinpodcasts.com/episodes/2026-12-14/</link>
+  <description>&lt;p&gt;Microsoft mitigated an Azure DNS disruption that primarily affected West Europe. Check subscription Service Health and correlate resolver and downstream errors with the incident window.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://azure.previouslyinpodcasts.com/episodes/2026-12-14/"&gt;https://azure.previouslyinpodcasts.com/episodes/2026-12-14/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Microsoft: Azure DNS incident JR7S-M18 - &lt;a href="https://azure.status.microsoft/status/history/?eventId=11223"&gt;https://azure.status.microsoft/status/history/?eventId=11223&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Azure Service Health - &lt;a href="https://learn.microsoft.com/en-us/azure/service-health/overview"&gt;https://learn.microsoft.com/en-us/azure/service-health/overview&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-azure/episodes/2026-12-14/</guid>
+  <pubDate>Tue, 15 Dec 2026 08:16:39 +0000</pubDate>
+  <itunes:duration>00:01:19</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-azure/audio/Previously-in-Azure-2026-12-14.mp3" length="947370" type="audio/mpeg" />
+</item>
+    <item>
       <title>Azure Storage outage disrupts multiple regions</title>
       <link>https://azure.previouslyinpodcasts.com/episodes/2026-12-13/</link>
       <description>&lt;p&gt;A multi-region Azure Storage outage disrupted a subset of storage clusters and dependent services. Review affected workloads and check for delayed or failed operations. Snowflake reported a similar, overlapping incident, but the providers have not confirmed that both reports refer to the same incident.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://azure.previouslyinpodcasts.com/episodes/2026-12-13/"&gt;https://azure.previouslyinpodcasts.com/episodes/2026-12-13/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Microsoft Azure status history, incident YG6T-SK8 - &lt;a href="https://azure.status.microsoft/en-us/status/history/"&gt;https://azure.status.microsoft/en-us/status/history/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Snowflake incident INC20000401 - &lt;a href="https://status.snowflake.com/incidents/5hnxv3mvwq0f"&gt;https://status.snowflake.com/incidents/5hnxv3mvwq0f&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
