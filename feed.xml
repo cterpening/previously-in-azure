@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>AKS Linux nodes: what to do before the patched image arrives</title>
+  <link>https://azure.previouslyinpodcasts.com/episodes/2026-12-17/</link>
+  <description>&lt;p&gt;Microsoft’s December 17 AKS advisory covers a Linux kernel privilege escalation. Check which pools run untrusted workloads, and verify a fixed kernel after your regional node-image upgrade.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://azure.previouslyinpodcasts.com/episodes/2026-12-17/"&gt;https://azure.previouslyinpodcasts.com/episodes/2026-12-17/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Microsoft AKS security bulletin: Dirty Wrap - &lt;a href="https://learn.microsoft.com/en-us/azure/aks/security-bulletins/overview#aks-2026-0010-aks-advisory-and-mitigation-guide-for-cve-2026-145930-dirty-wrap"&gt;https://learn.microsoft.com/en-us/azure/aks/security-bulletins/overview#aks-2026-0010-aks-advisory-and-mitigation-guide-for-cve-2026-145930-dirty-wrap&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Microsoft Azure Front Door upgrade and mitigation guidance - &lt;a href="https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359"&gt;https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-azure/episodes/2026-12-17/</guid>
+  <pubDate>Fri, 18 Dec 2026 09:45:15 +0000</pubDate>
+  <itunes:duration>00:01:50</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-azure/audio/Previously-in-Azure-2026-12-17.mp3" length="1321973" type="audio/mpeg" />
+</item>
+    <item>
   <title>Azure DNS disruption: what West Europe operators should check</title>
   <link>https://azure.previouslyinpodcasts.com/episodes/2026-12-14/</link>
   <description>&lt;p&gt;Microsoft mitigated an Azure DNS disruption that primarily affected West Europe. Check subscription Service Health and correlate resolver and downstream errors with the incident window.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://azure.previouslyinpodcasts.com/episodes/2026-12-14/"&gt;https://azure.previouslyinpodcasts.com/episodes/2026-12-14/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Microsoft: Azure DNS incident JR7S-M18 - &lt;a href="https://azure.status.microsoft/status/history/?eventId=11223"&gt;https://azure.status.microsoft/status/history/?eventId=11223&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Azure Service Health - &lt;a href="https://learn.microsoft.com/en-us/azure/service-health/overview"&gt;https://learn.microsoft.com/en-us/azure/service-health/overview&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
